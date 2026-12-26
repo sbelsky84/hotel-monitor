@@ -2,4 +2,4 @@ monitors:
   - name: "Tsurunoyu Onsen"
     url: "https://www.hitou.or.jp/provider/plans?providerId=598&unguest=off&un=off&roomUsage=020000000&r=1&fromYear=2027&fromMonth=4&fromDate=25&toYear=2027&toMonth=4&toDate=26"
     type: keyword
-    keyword: "鶴の湯"
+    keyword: "即時予約"
