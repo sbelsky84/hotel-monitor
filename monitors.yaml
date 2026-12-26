@@ -1,15 +1,5 @@
 monitors:
-  - name: Example.com uptime
-    url: https://example.com
-    type: uptime
-    max_response_ms: 3000      # optional, default 3000
-
-  - name: Book price (A Light in the Attic)
-    url: https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html
-    type: content
-    selector: "p.price_color"  # alert when this text changes
-
-  - name: Example domain keyword
-    url: https://example.com
+  - name: "Tsurunoyu Onsen"
+    url: "https://www.hitou.or.jp/provider/plans?providerId=598&unguest=off&un=off&roomUsage=020000000&r=1&fromYear=2027&fromMonth=4&fromDate=28&toYear=2027&toMonth=4&toDate=29"
     type: keyword
-    keyword: "Example Domain"  # alert when it appears/disappears
+    keyword: "即時予約"
