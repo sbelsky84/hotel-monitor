@@ -9,5 +9,9 @@
   "Example domain keyword": {
     "status": "up",
     "value": "present"
+  },
+  "Tsurunoyu Onsen": {
+    "status": "up",
+    "value": "absent"
   }
 }
