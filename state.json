@@ -12,6 +12,6 @@
   },
   "Tsurunoyu Onsen": {
     "status": "up",
-    "value": "present"
+    "value": "absent"
   }
 }
